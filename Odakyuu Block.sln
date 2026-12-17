@@ -7,6 +7,8 @@ Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Odakyuu Block", "Odakyuu Bl
 EndProject
 Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Odakyuu Block Setup", "Odakyuu Block Setup\Odakyuu Block Setup.vdproj", "{5E65B466-C253-4967-91B4-F16BD05AEF4B}"
 EndProject
+Project("{778DAE3C-4631-46EA-AA77-85C1314464D9}") = "Odakyuu Block.Tests", "Odakyuu Block.Tests\Odakyuu Block.Tests.vbproj", "{8B2F4D61-3C7E-4A95-B0D8-6E1F2A9C4D73}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -19,6 +21,10 @@ Global
 		{FC98E4C4-1CD4-4894-BD4A-C437239E7EC0}.Release|Any CPU.Build.0 = Release|Any CPU
 		{5E65B466-C253-4967-91B4-F16BD05AEF4B}.Debug|Any CPU.ActiveCfg = Debug
 		{5E65B466-C253-4967-91B4-F16BD05AEF4B}.Release|Any CPU.ActiveCfg = Release
+		{8B2F4D61-3C7E-4A95-B0D8-6E1F2A9C4D73}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B2F4D61-3C7E-4A95-B0D8-6E1F2A9C4D73}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B2F4D61-3C7E-4A95-B0D8-6E1F2A9C4D73}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B2F4D61-3C7E-4A95-B0D8-6E1F2A9C4D73}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
