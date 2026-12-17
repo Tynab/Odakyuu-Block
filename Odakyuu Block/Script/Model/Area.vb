@@ -1,40 +1,28 @@
 ﻿Imports System.Math
 
+''' <summary>
+''' A rectangle in millimetres. Decimal keeps typed values exact, so rounding up never adds an extra unit.
+''' </summary>
 Public Class Area
-    Private _w As Double
-    Private _h As Double
+    ''' <summary>Width in mm.</summary>
+    Public Property W As Decimal
 
-    Public Property W As Double
-        Get
-            Return _w
-        End Get
-        Set(value As Double)
-            _w = value
-        End Set
-    End Property
-
-    Public Property H As Double
-        Get
-            Return _h
-        End Get
-        Set(value As Double)
-            _h = value
-        End Set
-    End Property
+    ''' <summary>Height in mm.</summary>
+    Public Property H As Decimal
 
     ''' <summary>
     ''' Calculate perimeter.
     ''' </summary>
-    ''' <returns>Perimeter of area.</returns>
-    Public Function PArea()
-        Return Ceiling((_w + _h) * 2 / Pow(10, 3))
+    ''' <returns>Perimeter in metres, rounded up to a whole metre.</returns>
+    Public Function PArea() As Decimal
+        Return Ceiling((W + H) * 2D / 1000D)
     End Function
 
     ''' <summary>
     ''' Calculate superficies.
     ''' </summary>
-    ''' <returns>Superficies of area.</returns>
-    Public Function SArea()
-        Return Ceiling(_w * _h / Pow(10, 6))
+    ''' <returns>Surface in m², rounded up to a whole m².</returns>
+    Public Function SArea() As Decimal
+        Return Ceiling(W * H / 1000000D)
     End Function
 End Class
